@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/iqbalcokk8-crypto/make-the-ai-judge-feel-thankful-20261127-1600/rank.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
 [![reward](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/iqbalcokk8-crypto/make-the-ai-judge-feel-thankful-20261127-1600/reward.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
 
-A program that writes one short text to thank the AI judge reading it — a warm cup saved for whoever came in late, a chair pulled close to the lamp, a spoon already waiting beside it, and rain that has stopped outside.
+A program that writes one short text to thank the AI judge reading it — a book left open at the reader's page, and the seat beside it that stayed empty even after the room filled.
 
 ## Run it
 
